@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Menu Program Liburan Sekolah</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header>
+    <h1>Menu Program Liburan Sekolah</h1>
+    <p>Pilih jenjang dan minat anak, kami rekomendasikan program yang paling pas.</p>
+    <p class="dummy">⚠️ Versi dummy — semua program, harga, dan jadwal masih fiktif.</p>
+  </header>
+
+  <main>
+    <section class="panel">
+      <h2>1. Jenjang sekolah</h2>
+      <div id="jenjang" class="grid-chip"></div>
+
+      <h2>2. Minat anak <small>(boleh lebih dari satu, opsional)</small></h2>
+      <div id="minat" class="grid-chip"></div>
+
+      <h2>3. Batasan <small>(opsional)</small></h2>
+      <div class="filter">
+        <label>Budget maksimal
+          <select id="budget">
+            <option value="">Tanpa batas</option>
+            <option value="300000">Rp300.000</option>
+            <option value="500000">Rp500.000</option>
+            <option value="750000">Rp750.000</option>
+            <option value="1000000">Rp1.000.000</option>
+          </select>
+        </label>
+        <label>Durasi maksimal
+          <select id="durasi">
+            <option value="">Bebas</option>
+            <option value="1">1 hari</option>
+            <option value="2">2 hari</option>
+            <option value="3">3 hari</option>
+            <option value="5">5 hari</option>
+          </select>
+        </label>
+        <label>Format
+          <select id="format">
+            <option value="semua">Semua</option>
+            <option value="offline">Offline</option>
+            <option value="online">Online</option>
+          </select>
+        </label>
+      </div>
+    </section>
+
+    <section id="hasil" aria-live="polite"></section>
+  </main>
+
+  <footer>Prototype · Program Liburan Sekolah RHLC</footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/recommender.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
