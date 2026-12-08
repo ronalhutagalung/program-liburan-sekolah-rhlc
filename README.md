@@ -2,13 +2,13 @@
 
 Prototype (dummy) aplikasi **menu program event liburan sekolah** yang merekomendasikan program berdasarkan jenjang sekolah anak (SD 1–3, SD 4–6, SMP, SMA), minat, budget, durasi, dan format.
 
-> ⚠️ Semua data program, harga, dan kuota di `js/data.js` **fiktif**.
+> ⚠️ Semua data program, harga, dan kuota di `public/js/data.js` **fiktif**.
 
 ## Menjalankan
-Tanpa build, tanpa dependensi. Buka `index.html` langsung di browser, atau:
+Tanpa build, tanpa dependensi. Buka `public/index.html` langsung di browser, atau:
 
 ```bash
-python3 -m http.server 8000
+python3 -m http.server 8000 -d public
 ```
 
 lalu buka http://localhost:8000.
@@ -16,11 +16,12 @@ lalu buka http://localhost:8000.
 ## Struktur
 | File | Isi |
 |---|---|
-| `index.html` | Halaman utama |
-| `css/style.css` | Tampilan (responsif) |
-| `js/data.js` | Data dummy: jenjang, kategori minat, 16 program |
-| `js/recommender.js` | Logika rekomendasi (bisa diuji di Node) |
-| `js/app.js` | Interaksi UI |
+| `public/index.html` | Halaman utama |
+| `public/css/style.css` | Tampilan (responsif) |
+| `public/js/data.js` | Data dummy: jenjang, kategori minat, 16 program |
+| `public/js/recommender.js` | Logika rekomendasi (bisa diuji di Node) |
+| `public/js/app.js` | Interaksi UI |
+| `wrangler.jsonc` | Konfigurasi Cloudflare Workers (static assets dari `public/`) |
 | `tests/recommender.test.js` | Tes logika: `node tests/recommender.test.js` |
 
 ## Cara rekomendasi bekerja

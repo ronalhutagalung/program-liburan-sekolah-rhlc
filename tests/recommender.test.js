@@ -4,8 +4,8 @@ const fs = require("fs");
 const vm = require("vm");
 const ctx = {};
 vm.createContext(ctx);
-vm.runInContext(fs.readFileSync(__dirname + "/../js/data.js", "utf8") + ";this.PROGRAM=PROGRAM;this.JENJANG=JENJANG;", ctx);
-const { rekomendasikan } = require("../js/recommender.js");
+vm.runInContext(fs.readFileSync(__dirname + "/../public/js/data.js", "utf8") + ";this.PROGRAM=PROGRAM;this.JENJANG=JENJANG;", ctx);
+const { rekomendasikan } = require("../public/js/recommender.js");
 const { PROGRAM, JENJANG } = ctx;
 
 // Setiap jenjang punya minimal 1 program, dan semua hasil sesuai jenjang.

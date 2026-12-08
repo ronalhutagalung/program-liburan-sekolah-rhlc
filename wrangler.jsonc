@@ -1,0 +1,9 @@
+{
+  // Situs statis murni: Cloudflare hanya menyajikan isi folder public/.
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "program-liburan-sekolah-rhlc",
+  "compatibility_date": "2025-12-01",
+  "assets": {
+    "directory": "./public"
+  }
+}
